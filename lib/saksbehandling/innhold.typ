@@ -10,7 +10,7 @@
 }
 
 #let render-tekstsegment(segment) = {
-  let tekst = segment.at("tekst").replace("\u{f0a7}", "").replace("\t", " ")
+  let tekst = segment.at("tekst").replace("\u{f0a7}", "").replace("\u{f02d}", "").replace("\t", " ")
   let innhold = linjeskift(tekst)
   let formatteringer = segment.at("formattering")
   let støttede-formatteringer = ("FET", "KURSIV", "UNDERSTREK")

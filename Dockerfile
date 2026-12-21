@@ -1,4 +1,4 @@
-FROM ghcr.io/navikt/pdfgenrs:1.0.62
+FROM ghcr.io/navikt/pdfgenrs:1.0.64
 
 ENV RUST_LOG=trace
 ENV COMPILE_TIMEOUT_SECONDS=60
